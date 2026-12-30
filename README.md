@@ -2,7 +2,9 @@
 
 A voice customer service agent for a small B&B in Kenting: guests **speak** their question in Chinese, English or a mix of both, and hear a correct answer about rooms, prices and house rules **in the same language**.
 
-**Demo video (about 3 minutes):** [https://youtu.be/VIDEO_ID](https://youtu.be/VIDEO_ID)
+**Demo video:** [https://youtu.be/Isdwd43c2JI](https://youtu.be/Isdwd43c2JI)
+
+[![Demo video: click to watch on YouTube](https://img.youtube.com/vi/Isdwd43c2JI/hqdefault.jpg)](https://youtu.be/Isdwd43c2JI)
 
 > Course final project, Deep Learning. Student: F115119122 Chu Yu-Xuan.
 > It grows my midterm project (a text agent with tools and RAG) into a **voice app**: I added the ears (speech recognition) and the mouth (speech synthesis).
