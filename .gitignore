@@ -1,0 +1,12 @@
+.env
+*.db
+__pycache__/
+venv/
+.venv/
+node_modules/
+build/
+dist/
+.DS_Store
+Thumbs.db
+# test recordings made by tests/test_voice.py (synthetic, can be made again)
+tests/audio/
